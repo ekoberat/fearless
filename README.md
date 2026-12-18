@@ -1,29 +1,28 @@
-# FearLess — Akıllı Saat Destekli Biyo-Geri Bildirim ve Kademeli Maruz Bırakma Sistemi
+﻿# FearLess — Smartwatch-Assisted Biofeedback and Gradual Exposure System
 
-> **Geliştiriciler:** Ahmet Faruk KOÇ, Ekmel Berat ŞOGEN  
-> **Okul:** Teknopark İstanbul Mesleki ve Teknik Anadolu Lisesi, Türkiye  
+> **Developers:** Ahmet Faruk KOÇ, Ekmel Berat ŞOGEN  
+> **School:** Teknopark İstanbul Vocational and Technical Anatolian High School, Türkiye  
 > **Platform:** Android (Kotlin, Jetpack Compose, Material 3, Android 14 / API 34)  
-> **Hedef Donanım:** **TECNO Watch Pro 2** (Bluetooth LE GATT Heart Rate Profile `0x180D` / `0x2A37`)  
-> **Proje Konumu:** `C:\Users\ahmet faruk\Desktop\FearLess`
+> **Target Hardware:** **TECNO Watch Pro 2** (Bluetooth LE GATT Heart Rate Profile `0x180D` / `0x2A37`)  
 
 ---
 
-## 1. Güncel Sistem Mimarisi ve Özellikler
+## 1. System Architecture and Key Features
 
-1. **Çift Çalışma Modu (Saatli / Saatsiz):**
-   - **Saatli Mod (`WITH_WATCH`):** 48 saatlik otonom değerlendirme testi toplam süreyi aktif fobi sayısına eşit böler (`48 saat / 9 fobi = fobi başına 5 saat 20 dakika`). Fobiler karışık sırada gelir ancak her fobi kendi içinde Seviye 1'den Seviye 4'e artar. Test sonunda tetiklenme tespit edilen fobiler tedaviye alınır; terapi sırasında nabız normale dönene (`±6 BPM`, 5 sn) kadar aynı seviye korunur.
-   - **Saatsiz Mod (`WITHOUT_WATCH`):** 48 saatlik test aşaması olmadan rastgele zamanlarda (3–7 dakika arası) fobi görseli köşeden çıkar. Görsel kaybolduktan hemen sonra ekranda **0–10 SUDS Korku Oylama Penceresi** açılır (`0–4 Normal`, `4–7 Korkmuş`, `7–10 Yüksek Fobi`).
-2. **Arka Planı Silinmiş, Tam Opak Köşe Görselleri:**
-   - 9 fobi × 4 seviye = 36 adet gerçek stok fotoğrafın arka planı temizlenmiştir (`92 dp`, `PHOTO_TRANSPARENCY_ALPHA = 1.0f`, köşe/kenar boyunca yavaş süzülme, 60–120 sn kalma süresi).
-3. **Canlı BLE Nabız Ön-Okuma (Pre-fetch):**
-   - Saatli modda her uyaran ekrana çıkmadan önce `TecnoWatchBleProvider.requestFreshHeartRate()` ile saatten taze kalp ritmi istenir. Simülasyon döngüleri tamamen kaldırılmıştır.
-4. **Çift Dil Desteği (TR / EN) ve Veri Dışa Aktarımı:**
-   - Ayarlar ekranından Türkçe / English dil değişimi yapılabilir.
-   - Oturum (`ExposureSession`) ve değerlendirme (`AssessmentRecord`) verileri **CSV** ve **JSON** formatında dışa aktarılabilir (`DataExportHelper`).
+1. **Dual Operating Modes (With Watch / Without Watch):**
+   - **With Watch Mode (`WITH_WATCH`):** The 48-hour autonomous assessment test divides the total duration equally among active phobias (`48 hours / 9 phobias = 5 hours 20 minutes per phobia`). Phobias appear in randomized order, while each phobia progresses internally from Level 1 to Level 4. Phobias that trigger a physiological response during the test are enrolled in therapy; during therapy, the current exposure level is maintained until heart rate stabilizes (`±6 BPM` for 5 seconds).
+   - **Without Watch Mode (`WITHOUT_WATCH`):** Bypasses the 48-hour assessment phase and displays phobia stimuli from the screen corner at random intervals (3–7 minutes). Immediately after the stimulus disappears, a **0–10 SUDS Fear Rating Window** opens (`0–4 Normal`, `4–7 Afraid`, `7–10 High Phobia`).
+2. **Background-Removed, Full-Opacity Corner Stimuli:**
+   - Backgrounds of 36 real stock images (9 phobias × 4 levels) have been removed (`92 dp`, `PHOTO_TRANSPARENCY_ALPHA = 1.0f`, slow gliding motion along screen corners/edges, 60–120 seconds display duration).
+3. **Live BLE Heart Rate Pre-fetch:**
+   - In watch mode, a fresh heart rate reading is requested from the smartwatch via `TecnoWatchBleProvider.requestFreshHeartRate()` right before each stimulus is displayed. All simulation loops have been completely removed.
+4. **Bilingual Support (TR / EN) and Data Export:**
+   - Instant Turkish / English language switching is available via the Settings screen.
+   - Session (`ExposureSession`) and assessment (`AssessmentRecord`) logs can be exported in **CSV** and **JSON** formats (`DataExportHelper`).
 
 ---
 
-## 2. Temel Yapılandırma (`FearlessAdaptiveDefaults.kt`)
+## 2. Core Configuration (`FearlessAdaptiveDefaults.kt`)
 
 ```kotlin
 const val OVERLAY_INTERVAL_MINUTES: Int = 5
@@ -38,11 +37,11 @@ const val STABILIZATION_REQUIRED_SECONDS: Int = 5
 
 ---
 
-## 3. Testler ve Proje Raporu
+## 3. Unit Tests and Project Report
 
-- **Birim Testleri (`app/src/test/java/com/fearless/app/BiofeedbackAlgorithmTest.kt`):**
-  - Nabız stabilizasyon eşiği (`±6 BPM`), `48h / N` kota bölümü (`19.200.000 ms`), SUDS (`0–4 / 4–7 / 7–10`) sınıflandırması ve çift dilli fobi adları JUnit4 ile doğrulanır:
+- **Unit Tests (`app/src/test/java/com/fearless/app/BiofeedbackAlgorithmTest.kt`):**
+  - Heart rate stabilization threshold (`±6 BPM`), `48h / N` quota division (`19,200,000 ms`), SUDS (`0–4 / 4–7 / 7–10`) classification, and bilingual phobia labels are verified with JUnit4:
   ```powershell
   .\gradlew.bat testDebugUnitTest assembleDebug
   ```
-- **İngilizce Proje Raporu:** `FearLess_Project_Report.pdf` (3 sayfa, Arial 11 pt, 1,5 satır aralığı; oluşturucu script: `generate_report.py`).
+- **English Project Report:** `FearLess_Project_Report.pdf` (3 pages, Arial 11 pt, 1.5 line spacing; generator script: `generate_report.py`).
