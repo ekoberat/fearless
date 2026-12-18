@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Crimson Blood Droplet -->
+    <path
+        android:fillColor="#DC2626"
+        android:strokeColor="#991B1B"
+        android:strokeWidth="2"
+        android:pathData="M60,15 C60,15 95,65 95,85 C95,104 79,120 60,120 C41,120 25,104 25,85 C25,65 60,15 60,15 Z" />
+    <!-- Light Reflection Highlight -->
+    <path
+        android:fillColor="#FCA5A5"
+        android:pathData="M44,75 C42,80 43,88 47,94 C48,91 47,85 49,81 C51,77 55,75 58,74 C52,73 46,73 44,75 Z" />
+</vector>

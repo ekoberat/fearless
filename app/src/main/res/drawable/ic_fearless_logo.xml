@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Gradient Shield Background -->
+    <path
+        android:fillColor="#1C2541"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:pathData="M48,8 L82,22 C82,58 48,86 48,86 C48,86 14,58 14,22 Z" />
+    <!-- Pulse Line across center -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,48 L36,48 L42,32 L48,64 L54,42 L58,48 L72,48" />
+    <!-- Calming cyan aura dots -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M48,22 A3,3 0 1,1 48,28 A3,3 0 1,1 48,22" />
+</vector>

@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Airplane Wing through clouds -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M0,0 L120,0 L120,120 L0,120 Z" />
+    <!-- Wing Silhouette -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.5"
+        android:pathData="M0,120 L85,75 L95,68 L80,68 L0,105 Z" />
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M88,71 L95,68 L94,76 Z" />
+    <!-- Fluffy high altitude clouds -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M20,40 A15,15 0 0,1 45,35 A22,22 0 0,1 80,38 A18,18 0 0,1 105,48 L15,48 Z" />
+</vector>

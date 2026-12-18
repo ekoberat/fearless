@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Dog Profile (Alert German Shepherd Silhouette) -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#475569"
+        android:strokeWidth="1.5"
+        android:pathData="M25,115 L25,95 C25,80 32,70 42,65 L48,32 L58,15 L62,35 L76,42 L95,45 C102,46 106,50 106,58 C106,64 98,66 90,66 L78,66 L74,78 C74,90 85,98 95,115 Z" />
+    <!-- Alert Eye -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M68,42 A2.5,2.5 0 1,1 68,47 A2.5,2.5 0 1,1 68,42" />
+    <!-- Dog teeth / snout detail -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M98,60 L104,60 L96,64 Z" />
+</vector>

@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Abdomen -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#334155"
+        android:strokeWidth="1.5"
+        android:pathData="M60,65 C48,65 40,76 40,90 C40,105 49,114 60,114 C71,114 80,105 80,90 C80,76 72,65 60,65 Z" />
+    <!-- Abdomen stripe pattern -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#64748B"
+        android:strokeWidth="2"
+        android:pathData="M50,82 C55,85 65,85 70,82 M46,92 C54,96 66,96 74,92 M50,102 C55,105 65,105 70,102" />
+    <!-- Cephalothorax (Head/Chest) -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1"
+        android:pathData="M60,45 C52,45 46,51 46,62 C46,70 52,74 60,74 C68,74 74,70 74,62 C74,51 68,45 60,45 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#38BDF8" android:pathData="M56,50 A1.5,1.5 0 1,1 56,53 A1.5,1.5 0 1,1 56,50" />
+    <path android:fillColor="#38BDF8" android:pathData="M64,50 A1.5,1.5 0 1,1 64,53 A1.5,1.5 0 1,1 64,50" />
+    <path android:fillColor="#00E5FF" android:pathData="M52,53 A1,1 0 1,1 52,55 A1,1 0 1,1 52,53" />
+    <path android:fillColor="#00E5FF" android:pathData="M68,53 A1,1 0 1,1 68,55 A1,1 0 1,1 68,53" />
+    <!-- Left Legs -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M48,52 L26,35 L12,46 M46,58 L20,54 L8,68 M47,66 L22,76 L14,95 M50,72 L32,92 L24,115" />
+    <!-- Right Legs -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M72,52 L94,35 L108,46 M74,58 L100,54 L112,68 M73,66 L98,76 L106,95 M70,72 L88,92 L96,115" />
+</vector>

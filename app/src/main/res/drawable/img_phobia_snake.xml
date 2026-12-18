@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Snake Coiled Body -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#047857"
+        android:strokeWidth="11"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,96 C16,70 30,45 60,45 C92,45 106,70 85,92 C68,106 38,98 42,75 C45,58 75,56 86,68" />
+    <!-- Snake Inner Pattern -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M26,92 C20,72 32,50 60,50 C88,50 100,70 82,90 C66,102 42,94 45,77 C48,64 72,62 82,70" />
+    <!-- Snake Head -->
+    <path
+        android:fillColor="#065F46"
+        android:strokeColor="#34D399"
+        android:strokeWidth="1.5"
+        android:pathData="M86,68 C96,62 108,66 112,74 C112,82 102,86 92,82 Z" />
+    <!-- Eye -->
+    <path android:fillColor="#FBBF24" android:pathData="M102,71 A2,2 0 1,1 102,75 A2,2 0 1,1 102,71" />
+    <path android:fillColor="#000000" android:pathData="M102,72 L102,74" />
+    <!-- Tongue -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#EF4444"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M112,75 L120,74 M118,74 L122,70 M118,74 L122,78" />
+</vector>

@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Syringe Cylinder Body -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2.5"
+        android:pathData="M48,35 L72,35 L72,85 L48,85 Z" />
+    <!-- Liquid level inside syringe -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M50,55 L70,55 L70,83 L50,83 Z" />
+    <!-- Measurement lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0369A1"
+        android:strokeWidth="1.5"
+        android:pathData="M48,45 L58,45 M48,55 L62,55 M48,65 L58,65 M48,75 L62,75" />
+    <!-- Plunger (Top) -->
+    <path
+        android:fillColor="#94A3B8"
+        android:strokeColor="#475569"
+        android:strokeWidth="2"
+        android:pathData="M56,12 L64,12 L64,35 L56,35 Z M46,12 L74,12" />
+    <!-- Needle Hub -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M56,85 L64,85 L62,92 L58,92 Z" />
+    <!-- Stainless Steel Sharp Needle Tip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M60,92 L60,118" />
+    <!-- Highlight shine on needle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,94 L60,94 L60,114 L59,114 Z" />
+</vector>

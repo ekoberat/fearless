@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Confined Walls Closing in -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#64748B"
+        android:strokeWidth="3"
+        android:pathData="M15,15 L105,15 L105,105 L15,105 Z" />
+    <!-- Inward Arrows squeezing room -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M20,60 L32,50 L32,56 L44,56 L44,64 L32,64 L32,70 Z" />
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M100,60 L88,50 L88,56 L76,56 L76,64 L88,64 L88,70 Z" />
+    <!-- Tight space figure -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M60,45 A7,7 0 1,1 60,59 A7,7 0 1,1 60,45 M52,65 L68,65 L68,88 L52,88 Z" />
+</vector>

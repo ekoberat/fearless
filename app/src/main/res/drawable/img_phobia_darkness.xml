@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Dim Background Vignette -->
+    <path
+        android:fillColor="#090D16"
+        android:pathData="M15,15 L105,15 C110,15 115,20 115,25 L115,95 C115,100 110,105 105,105 L15,105 C10,105 5,100 5,95 L5,25 C5,20 10,15 15,15 Z" />
+    <!-- Half-open Dark Doorway -->
+    <path
+        android:fillColor="#020617"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M35,28 L75,28 L75,100 L35,100 Z" />
+    <!-- Narrow sliver of light coming through door -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M73,28 L78,28 L78,100 L73,100 Z" />
+    <!-- Glowing yellow moon / slit in darkness -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M60,45 A10,10 0 1,1 55,30 A12,12 0 0,0 60,45" />
+</vector>
